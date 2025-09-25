@@ -9,23 +9,31 @@ This site is maintained by the Microsoft teams covering Professional Services fo
 
 ## Upcoming Hands-on Labs
 
-| Event Date | Event Type | Event Title | Registration Link |
-| :---: | :---: | :---: | :---: |
-| 05/29/2025 | Hands-On Lab | Call Center Data Analysis Using Azure AI Services And Azure OpenAI | [Register Here](https://ms-workshops.cloudevents.ai/ms-innovation-workshops/events/cb46b5e5-69b5-4966-b5f2-7d6a36f351ce)
+| Event Date | Event Type | Event Title | Event Description | Registration Link |
+| :---: | :---: | :--- | :--- | :---: |
+
+_No upcoming hands-on labs are scheduled right now._
 
 ## Upcoming Webinar Series
 
-### WMW Azure Enablement Series Presents: App Modernization in the Age of AI
+### WMW Azure Enablement Series – Upcoming Sessions
 
-| Event Date | Event Type | Event Title | Registration Link |
-| :---: | :---: | :---: | :---: |
-| 04/16/2025 | Webinar | Turbulence-Free Migration: Tools & Tactics for Cloud Success | [Register Here](https://msit.events.teams.microsoft.com/event/8db2953d-4372-4780-8f6f-c5c6610d27f9@72f988bf-86f1-41af-91ab-2d7cd011db47) |
-| 04/23/2025 | Webinar | Smarter, Not Just Scalable: Unlocking AI in Your Cloud App | [Register Here](https://msit.events.teams.microsoft.com/event/e72ef48f-ec94-45a4-bea3-d14de7d736c2@72f988bf-86f1-41af-91ab-2d7cd011db47) |
+| Event Date | Event Type | Event Title | Event Description | Registration Link |
+| :---: | :---: | :--- | :--- | :---: |
+| 10/09/2025 | Webinar | GitHub Copilot AI Assistant: A Developer's Day in the Life | Watch Copilot agents streamline reviews, triage, and merges in real developer workflows. |  |
+| 10/23/2025 | Webinar | GitHub Copilot Coding Agents: From Backlog to Build | Deep dive into structuring Copilot Coding Agents to tackle backlog items collaboratively. |  |
+| 11/06/2025 | Webinar | GitHub Copilot Extensibility: Connecting Your Tools and Services | Explore MCP integrations to extend Copilot across custom tools and enterprise workflows. |  |
+| 11/20/2025 | Webinar | GitHub Actions & Azure DevOps: CI/CD at the Speed of AI | Speed CI/CD with Copilot, Actions, and Playwright-powered quality gates. |  |
+| 12/04/2025 | Webinar | Azure Developer CLI & GitHub Copilot: From Zero to Cloud Infrastructure | Provision cloud environments faster with azd and Copilot-guided Terraform scaffolding. |  |
+| 12/18/2025 | Webinar | GitHub Advanced Security: Building Secure Code from the Start | Secure code from commit to release with Copilot, Dependabot, and CodeQL insights. |  |
+| 01/01/2026 | Webinar | GitHub Copilot: Turning Code into Knowledge | Turn Copilot outputs into docs, guides, and knowledge ready for every developer. |  |
+| 01/15/2026 | Webinar | Microsoft Playwright Testing: Intelligent Testing with GitHub & Azure DevOps | Automate resilient test coverage using Playwright, Copilot prompts, and Azure pipelines. |  |
+| 01/29/2026 | Webinar | Azure Load Testing: Engineering Resilience with AI | Apply AI-driven load testing to monitor and harden app reliability in production. |  |
 
 
 ## Past Events
 
-### WMW Azure Enablement Series Presents: App Modernization in the Age of AI
+### WMW Azure Enablement Series – Past Sessions
 
 | Event Date | Event Type | Event Title | Link to Recording and Presentation |
 | :---: | :---: | :---: | :---: |
